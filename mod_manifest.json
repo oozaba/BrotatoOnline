@@ -1,0 +1,12 @@
+{
+  "name": "BrotatoOnline",
+  "version": "0.1.0",
+  "description": "真正的 P2P 在线联机 Mod，基于 ENet UDP 网络传输，低延迟合作游玩",
+  "author": "YourName",
+  "game_id": "1942280",
+  "game_version": "1.1.0.0",
+  "dependencies": {
+    "GodotModLoader": ">=6.0.0"
+  },
+  "tags": ["multiplayer", "online", "co-op", "networking"]
+}

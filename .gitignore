@@ -1,0 +1,24 @@
+# Godot
+.import/
+export/
+*.import
+*.tmp
+
+# Mod packaging
+*.zip
+!BrotatoOnline*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+build/
+dist/
+
+# Godot Mod Loader cache
+mods-unpacked/
